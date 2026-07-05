@@ -1,4 +1,3 @@
-````markdown
 # 🧤 ALISA – Smart Glove for Industrial Object Recognition using Deep Learning
 
 > A real-time wearable AI system that combines force sensor data and indoor localization to recognize hand gestures, identify picked objects, and monitor industrial pick-and-place operations.
@@ -232,44 +231,6 @@ Potential future work includes:
 - Online continual learning
 - Integration with robotic manipulators
 - Multi-user smart glove support
-
----
-
-# 📁 Repository Structure
-
-```text
-.
-├── datasets/
-├── models/
-├── training/
-├── inference/
-├── sensor_fusion/
-├── configs/
-├── gui/
-├── scripts/
-├── results/
-├── docs/
-└── README.md
-```
-
-*(Update this structure according to your repository.)*
-
----
-
-# 📸 Demonstration
-
-Include screenshots or GIFs showing:
-
-- Smart glove hardware
-- Sensor waveforms
-- Training curves
-- GUI output
-- Real-time object recognition
-- Industrial shelf setup
-
-Visual demonstrations significantly improve the presentation of this repository.
-
----
 
 # 👨‍💻 About This Project
 
